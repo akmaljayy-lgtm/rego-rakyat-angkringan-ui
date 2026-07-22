@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#17110c" />
+  <title>Rego Rakyat · Angkringan — Pesan Online</title>
+  <meta name="description" content="Rego Rakyat, Roso Ningrat. Pesan sate, nasi kucing, kopi joss & wedang uwuh langsung dari meja kamu." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- ambient glow layer -->
+  <div class="ambient" aria-hidden="true">
+    <span class="glow glow--amber"></span>
+    <span class="glow glow--ember"></span>
+    <span class="lantern lantern--1">🏮</span>
+    <span class="lantern lantern--2">🏮</span>
+  </div>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a class="brand" href="#top" aria-label="Rego Rakyat beranda">
+        <span class="brand__mark">🍢</span>
+        <span class="brand__text">
+          <span class="brand__name">Rego Rakyat</span>
+          <span class="brand__tag">Roso Ningrat</span>
+        </span>
+      </a>
+
+      <nav class="header__nav">
+        <a href="#menu">Menu</a>
+        <a href="#cerita">Cerita</a>
+        <a href="#lokasi">Lokasi</a>
+      </nav>
+
+      <button class="cart-btn" id="cartBtn" aria-label="Buka keranjang">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3h2l2.2 12.2a1.6 1.6 0 0 0 1.6 1.3h8.4a1.6 1.6 0 0 0 1.6-1.3L21 7H6"/></svg>
+        <span class="cart-btn__badge" id="cartBadge" hidden>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="hero__inner">
+        <p class="hero__eyebrow">✦ Sugeng Rawuh ing Angkringan ✦</p>
+        <h1 class="hero__title">
+          <span class="hero__title-top">Rego Rakyat,</span>
+          <span class="hero__title-bottom">Roso Ningrat</span>
+        </h1>
+        <p class="hero__lead">
+          Moro tresno, monggo pinarak. Sate bakar mengepul, kopi joss membara,
+          wedang uwuh menghangatkan — semua dengan harga yang merakyat.
+        </p>
+        <div class="hero__cta">
+          <a href="#menu" class="btn btn--primary btn--lg">
+            Mulai Pesan
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#cerita" class="btn btn--ghost btn--lg">Kenalan dulu</a>
+        </div>
+
+        <div class="hero__stats">
+          <div class="stat"><b>60+</b><span>Menu asli</span></div>
+          <div class="stat-div"></div>
+          <div class="stat"><b>Rp1.500</b><span>Mulai dari</span></div>
+          <div class="stat-div"></div>
+          <div class="stat"><b>75 Mbps</b><span>WiFi gratis</span></div>
+        </div>
+      </div>
+
+      <div class="hero__card" aria-hidden="true">
+        <div class="ticket">
+          <div class="ticket__head">
+            <span>ANGKRINGAN</span>
+            <span>· MALAM ·</span>
+          </div>
+          <div class="ticket__big">🏮</div>
+          <div class="ticket__rows">
+            <div><span>Kopi Joss</span><b>Rp6.000</b></div>
+            <div><span>Nasi Kucing</span><b>Rp4.000</b></div>
+            <div><span>Sate Usus</span><b>Rp1.500</b></div>
+            <div><span>Wedang Uwuh</span><b>Rp5.000</b></div>
+          </div>
+          <div class="ticket__perf"></div>
+          <div class="ticket__foot">
+            <span>Monggo Pinarak</span>
+            <span class="ticket__qr">▦▦▦</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MENU ===================== -->
+    <section class="menu" id="menu">
+      <div class="section-head">
+        <p class="section-head__kicker">Daftar Menu</p>
+        <h2 class="section-head__title">Pilih, racik, langsung pesan</h2>
+        <p class="section-head__sub">Ketuk kartu untuk menambah ke keranjang. Harga rakyat, rasa ningrat.</p>
+      </div>
+
+      <!-- sticky control bar -->
+      <div class="menu-bar" id="menuBar">
+        <div class="search">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="text" id="search" placeholder="Cari menu… (kopi, sate, es)" autocomplete="off" />
+          <button class="search__clear" id="searchClear" hidden aria-label="Hapus pencarian">×</button>
+        </div>
+        <div class="tabs" id="tabs" role="tablist"><!-- injected --></div>
+      </div>
+
+      <div class="menu-grid" id="menuGrid"><!-- injected --></div>
+      <p class="menu-empty" id="menuEmpty" hidden>Yah, menu "<span></span>" nggak ketemu. Coba kata lain ya 🙏</p>
+    </section>
+
+    <!-- ===================== CERITA ===================== -->
+    <section class="story" id="cerita">
+      <div class="story__media">
+        <img src="assets/menu-board.jpg" alt="Papan menu angkringan Rego Rakyat" loading="lazy" />
+        <div class="story__badge">📍 Papan asli kami</div>
+      </div>
+      <div class="story__body">
+        <p class="section-head__kicker">Cerita Kami</p>
+        <h2 class="section-head__title">Tempat ngumpul, ngopi, dan ngobrol tanpa batas</h2>
+        <p>
+          <b>Rego Rakyat</b> lahir dari filosofi sederhana: makanan enak dan tempat nyaman
+          harusnya bisa dinikmati siapa saja. Dari sate bakar yang mengepul sampai kopi joss
+          dengan arang membara, semua kami sajikan dengan harga yang ramah di kantong.
+        </p>
+        <ul class="story__list">
+          <li><span>🔥</span> Sate & bacem dibakar dadakan tiap malam</li>
+          <li><span>☕</span> Kopi joss legendaris dengan arang asli</li>
+          <li><span>📶</span> WiFi ngebut 75 Mbps, betah nongkrong lama</li>
+        </ul>
+        <a href="#menu" class="btn btn--primary">Lihat Menu</a>
+      </div>
+    </section>
+
+    <!-- ===================== FOOTER / LOKASI ===================== -->
+    <footer class="footer" id="lokasi">
+      <div class="footer__grid">
+        <div>
+          <div class="brand brand--footer">
+            <span class="brand__mark">🍢</span>
+            <span class="brand__text">
+              <span class="brand__name">Rego Rakyat</span>
+              <span class="brand__tag">Roso Ningrat</span>
+            </span>
+          </div>
+          <p class="footer__note">Angkringan modern dengan cita rasa tradisional. Sugeng rawuh, monggo pinarak. 🙏</p>
+        </div>
+        <div>
+          <h4>Jam Buka</h4>
+          <p>Setiap Hari<br/>16.00 – 01.00 WIB</p>
+        </div>
+        <div>
+          <h4>Lokasi</h4>
+          <p>Jl. Malioboro No. 75<br/>Yogyakarta</p>
+        </div>
+        <div>
+          <h4>Kontak</h4>
+          <p>0812-3456-7890<br/>@regorakyat.id</p>
+        </div>
+      </div>
+      <div class="footer__base">
+        <span>© 2026 Rego Rakyat · Angkringan</span>
+        <span class="footer__credit">UI/UX concept — portfolio demo</span>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ===================== MOBILE CART BAR ===================== -->
+  <button class="cartbar" id="cartbar" hidden>
+    <span class="cartbar__count" id="cartbarCount">0</span>
+    <span class="cartbar__label">Lihat Keranjang</span>
+    <span class="cartbar__total" id="cartbarTotal">Rp0</span>
+  </button>
+
+  <!-- ===================== CART DRAWER ===================== -->
+  <div class="overlay" id="overlay" hidden></div>
+
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__head">
+      <div>
+        <h3>Keranjang</h3>
+        <p id="drawerSub">Meja siap, tinggal pilih</p>
+      </div>
+      <button class="icon-btn" id="drawerClose" aria-label="Tutup keranjang">×</button>
+    </div>
+
+    <div class="drawer__body" id="drawerBody"><!-- injected --></div>
+
+    <div class="drawer__foot" id="drawerFoot" hidden>
+      <div class="summary">
+        <div class="summary__row"><span>Subtotal</span><b id="sumSubtotal">Rp0</b></div>
+        <div class="summary__row summary__row--muted"><span>Biaya kemasan</span><b id="sumPack">Rp0</b></div>
+        <div class="summary__row summary__row--total"><span>Total</span><b id="sumTotal">Rp0</b></div>
+      </div>
+      <button class="btn btn--primary btn--block btn--lg" id="checkoutBtn">
+        Checkout
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+  </aside>
+
+  <!-- ===================== CHECKOUT / PAYMENT MODAL ===================== -->
+  <div class="sheet" id="sheet" aria-hidden="true">
+    <div class="sheet__panel" id="sheetPanel"><!-- injected steps --></div>
+  </div>
+
+  <!-- ===================== TOAST ===================== -->
+  <div class="toast-wrap" id="toastWrap"></div>
+
+  <!-- ===================== CONFETTI ===================== -->
+  <canvas class="confetti" id="confetti" hidden></canvas>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
